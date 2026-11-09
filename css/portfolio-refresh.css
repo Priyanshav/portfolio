@@ -1017,6 +1017,12 @@ p.sec-num,
   gap: 20px;
 }
 
+.credly-card {
+  width: 100%;
+  max-width: 1000px;
+  margin: 24px auto 0;
+}
+
 .platform-card {
   display: flex;
   min-width: 0;
@@ -1047,6 +1053,35 @@ p.sec-num,
 .platform-card .stats-header a {
   font-size: 0.8rem;
   white-space: nowrap;
+}
+
+.credly-badges {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 14px 10px;
+  padding: 18px;
+}
+
+.credly-badge {
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.credly-badge img {
+  display: block;
+  width: 100%;
+  max-width: 120px;
+  aspect-ratio: 1;
+  margin: 0 auto 8px;
+  object-fit: contain;
+}
+
+.credly-badge figcaption {
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 .leet-native {
