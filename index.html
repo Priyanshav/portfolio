@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Priyanshu Kumar, Computer Science undergraduate at NIET building cybersecurity projects and software." />
-  <meta name="author" content="Priyanshu Kumar" />
-  <title>Priyanshu Kumar | Software and Security</title>
+  <meta name="description" content="Priyanshu, Computer Science undergraduate at NIET building cybersecurity projects and software." />
+  <meta name="author" content="Priyanshu" />
+  <title>Priyanshu | Software and Security</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/portfolio-refresh.css" />
+  <link rel="stylesheet" href="css/layout-refresh.css?v=20261203-4" />
 </head>
 <body>
 
@@ -49,34 +50,48 @@
       <div class="hero-inner">
 
         <div class="hero-text">
+          <p class="availability-badge"><span aria-hidden="true"></span>Available</p>
           <p class="hero-tag">
             Computer Science undergraduate at NIET
           </p>
           <h1 class="hero-name">
-            Priyanshu Kumar
+            <span class="sr-only">Hello</span>
+            <span class="hero-greeting-slot" aria-hidden="true">
+              <span class="hero-greeting" id="hero-greeting">Hello</span>
+              <span class="hero-greeting hero-greeting-sizer">Salut</span>
+              <span class="hero-greeting hero-greeting-sizer">नमस्ते</span>
+              <span class="hero-greeting hero-greeting-sizer">你好</span>
+              <span class="hero-greeting hero-greeting-sizer">مرحبا</span>
+              <span class="hero-greeting hero-greeting-sizer">Olá</span>
+              <span class="hero-greeting hero-greeting-sizer">안녕</span>
+              <span class="hero-greeting hero-greeting-sizer">Ahoj</span>
+              <span class="hero-greeting hero-greeting-sizer">Hej</span>
+            </span> I am Priyanshu <span aria-hidden="true">&#128588;</span>
           </h1>
+          <div class="hero-visual">
+            <svg class="lanyard-rope" aria-hidden="true">
+              <path id="lanyard-path" d="M195 0 C195 46 195 62 195 126" />
+            </svg>
+            <div class="avatar-ring" id="draggable-photo" role="group" tabindex="0" aria-label="Profile photo. Drag to move it, or use the arrow keys.">
+              <div class="lanyard-clip" aria-hidden="true"><span></span><span></span></div>
+              <div class="avatar-inner">
+                <img src="assets/profile.jpeg" alt="Priyanshu" class="avatar-photo" draggable="false" />
+              </div>
+            </div>
+          </div>
           <p class="hero-role">
             Software Development and Cybersecurity
           </p>
           <p class="hero-desc">
-            I study computer science at NIET and build software, AI and security projects.
-            Recent work includes a deployed AI medical question-answering app and a customer
-            data transformation tool.
+            I turn curiosity into code, building secure software where cybersecurity, AI, and data science meet.
+            Recent work includes MindSpace, a mental health website; a Goods Management System;
+            a deployed AI medical chatbot; and a customer data transformation tool.
           </p>
           <div class="hero-btns">
             <a href="#projects" class="btn-primary">View projects</a>
             <a href="#contact" class="btn-outline">Contact me</a>
           </div>
         </div>
-
-        <div class="hero-visual">
-          <div class="avatar-ring">
-            <div class="avatar-inner">
-              <img src="assets/profile.jpeg" alt="Priyanshu Kumar" class="avatar-photo" />
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -97,17 +112,17 @@
         <div class="about-text reveal-left">
           <p>
             I&rsquo;m a <strong>Computer Science undergraduate</strong> at NIET, Greater Noida,
-            passionate about building intelligent, secure systems that solve real problems.
+            passionate about building intelligent, secure software that solves real problems.
           </p>
           <p>
-            I&rsquo;ve built a production RAG-based <strong>Medical AI Chatbot</strong> using
-            Sentence Transformers and FAISS, deployed on Hugging Face Spaces. I&rsquo;ve also
-            built a <strong>Customer Data Transformer</strong> that streamlines data pipelines
-            through an intuitive web application.
+            My projects include <strong>MindSpace</strong>, a full-stack mental wellness platform;
+            a <strong>Goods Management System</strong>; a RAG-based <strong>Medical AI Chatbot</strong>;
+            and a <strong>Customer Data Transformer</strong> for unifying candidate data.
           </p>
           <p>
-            Skilled in <strong>Docker</strong>, OOP, and <strong>Java</strong>, while
-            deepening knowledge in <strong>SQL</strong> and <strong>Computer Networks</strong>.
+            Skilled in <strong>Java</strong>, <strong>Spring Boot</strong>, <strong>Docker</strong>,
+            and OOP, while deepening knowledge in
+            <strong>Low-Level Design</strong>, <strong>SQL</strong>, and <strong>Computer Networks</strong>.
           </p>
           <p>
             I use an attacker&rsquo;s perspective to evaluate software and improve its security.
@@ -179,6 +194,7 @@
             <span class="skills-orbit-tag">SQL</span>
             <span class="skills-orbit-tag">HTML5</span>
             <span class="skills-orbit-tag">CSS3</span>
+            <span class="skills-orbit-tag">Spring Boot</span>
             <span class="skills-orbit-tag">Wireshark</span>
             <span class="skills-orbit-tag">Nmap</span>
             <span class="skills-orbit-tag">Kali Linux</span>
@@ -190,6 +206,7 @@
             <span class="skills-orbit-tag">LangChain</span>
             <span class="skills-orbit-tag">Streamlit</span>
             <span class="skills-orbit-tag">Flask</span>
+            <span class="skills-orbit-tag">FastAPI</span>
             <span class="skills-orbit-tag">Scikit-learn</span>
             <span class="skills-orbit-tag">RAG</span>
           </div>
@@ -995,12 +1012,12 @@
        FOOTER
   ============================================= -->
   <footer>
-    Built by <span>Priyanshu Kumar</span>
+    Built by <span>Priyanshu</span>
     &nbsp;&middot;&nbsp; Software development and security
   </footer>
 
   <!-- Page behavior and live GitHub profile data -->
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=20261203-7"></script>
   <script src="js/github.js"></script>
   <script src="js/tuf.js"></script>
 
